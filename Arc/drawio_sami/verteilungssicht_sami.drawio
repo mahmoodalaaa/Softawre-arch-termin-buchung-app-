@@ -1,0 +1,176 @@
+<mxfile host="65bd71144e">
+    <diagram id="nVNgl6AB39aSqgQHv3Wf" name="Page-1">
+        <mxGraphModel dx="947" dy="1211" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="231" value="" style="rounded=0;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+                    <mxGeometry x="2040" y="760" width="560" height="1000" as="geometry"/>
+                </mxCell>
+                <mxCell id="182" value="" style="endArrow=none;html=1;exitX=0.553;exitY=0.998;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.575;entryY=-0.004;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="178" target="185">
+                    <mxGeometry width="50" height="50" relative="1" as="geometry">
+                        <mxPoint x="2250" y="1278.5000000000002" as="sourcePoint"/>
+                        <mxPoint x="2371" y="1278" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="183" value="HTTPS" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="182">
+                    <mxGeometry x="-0.051" relative="1" as="geometry">
+                        <mxPoint as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="184" value="" style="group" vertex="1" connectable="0" parent="1">
+                    <mxGeometry x="2070" y="1400" width="400" height="350" as="geometry"/>
+                </mxCell>
+                <mxCell id="185" value="" style="shape=cube;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;darkOpacity=0.05;darkOpacity2=0.1;align=left;" vertex="1" parent="184">
+                    <mxGeometry width="400" height="350" as="geometry"/>
+                </mxCell>
+                <mxCell id="186" value="" style="shape=cube;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;darkOpacity=0.05;darkOpacity2=0.1;align=left;" vertex="1" parent="184">
+                    <mxGeometry x="30" y="55" width="360" height="285" as="geometry"/>
+                </mxCell>
+                <mxCell id="187" value="&amp;lt;&amp;lt;executionEnvironment&amp;gt;&amp;gt;&lt;div&gt;Android&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="184">
+                    <mxGeometry x="140" y="75" width="170" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="188" value="" style="group" vertex="1" connectable="0" parent="184">
+                    <mxGeometry x="165" y="17" width="90" height="43" as="geometry"/>
+                </mxCell>
+                <mxCell id="189" value="&amp;lt;&amp;lt;device&amp;gt;&amp;gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="188">
+                    <mxGeometry width="90" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="190" value="Google Pixel" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="188">
+                    <mxGeometry y="13" width="90" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="191" value="" style="group" vertex="1" connectable="0" parent="184">
+                    <mxGeometry x="17.5" y="120" width="380" height="210" as="geometry"/>
+                </mxCell>
+                <mxCell id="192" value="" style="verticalLabelPosition=bottom;verticalAlign=top;html=1;shape=mxgraph.basic.rect;fillColor2=none;strokeWidth=1;size=20;indent=5;" vertex="1" parent="191">
+                    <mxGeometry x="42.5" y="-10" width="310" height="220" as="geometry"/>
+                </mxCell>
+                <mxCell id="193" value="" style="whiteSpace=wrap;html=1;shape=mxgraph.basic.document" vertex="1" parent="191">
+                    <mxGeometry x="312.5" width="27.33" height="30.32" as="geometry"/>
+                </mxCell>
+                <mxCell id="194" value="&lt;div&gt;&amp;lt;&amp;lt;artifact&amp;gt;&amp;gt;&lt;/div&gt;TerminatorApp.ipa" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="191">
+                    <mxGeometry x="142.50333333333333" y="-4.837096774193549" width="120" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="195" value="" style="group" vertex="1" connectable="0" parent="191">
+                    <mxGeometry x="51.5" y="40" width="131" height="62" as="geometry"/>
+                </mxCell>
+                <mxCell id="196" value="" style="verticalLabelPosition=bottom;verticalAlign=top;html=1;shape=mxgraph.basic.rect;fillColor2=none;strokeWidth=1;size=20;indent=5;" vertex="1" parent="195">
+                    <mxGeometry width="131" height="62" as="geometry"/>
+                </mxCell>
+                <mxCell id="197" value="&lt;div&gt;&amp;lt;&amp;lt;component&amp;gt;&amp;gt;&lt;/div&gt;Auth Client" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="195">
+                    <mxGeometry x="5.458333333333333" y="6" width="110" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="198" value="" style="group" vertex="1" connectable="0" parent="191">
+                    <mxGeometry x="192.5" y="40" width="120" height="62" as="geometry"/>
+                </mxCell>
+                <mxCell id="199" value="" style="verticalLabelPosition=bottom;verticalAlign=top;html=1;shape=mxgraph.basic.rect;fillColor2=none;strokeWidth=1;size=20;indent=5;" vertex="1" parent="198">
+                    <mxGeometry width="120" height="62" as="geometry"/>
+                </mxCell>
+                <mxCell id="200" value="&lt;div&gt;&amp;lt;&amp;lt;component&amp;gt;&amp;gt;&lt;/div&gt;Secure Storage" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="198">
+                    <mxGeometry x="5.000000000000001" y="6" width="110" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="201" value="" style="group" vertex="1" connectable="0" parent="191">
+                    <mxGeometry x="51.5" y="120" width="131.66666666666666" height="62" as="geometry"/>
+                </mxCell>
+                <mxCell id="202" value="" style="verticalLabelPosition=bottom;verticalAlign=top;html=1;shape=mxgraph.basic.rect;fillColor2=none;strokeWidth=1;size=20;indent=5;" vertex="1" parent="201">
+                    <mxGeometry width="120" height="62" as="geometry"/>
+                </mxCell>
+                <mxCell id="203" value="&lt;div&gt;&amp;lt;&amp;lt;component&amp;gt;&amp;gt;&lt;/div&gt;Android Native Access" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="201">
+                    <mxGeometry x="-8.333333333333334" y="6" width="140" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="204" value="" style="group" vertex="1" connectable="0" parent="1">
+                    <mxGeometry x="2070" y="770" width="440" height="350" as="geometry"/>
+                </mxCell>
+                <mxCell id="205" value="" style="shape=cube;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;darkOpacity=0.05;darkOpacity2=0.1;align=left;" vertex="1" parent="204">
+                    <mxGeometry width="400" height="350" as="geometry"/>
+                </mxCell>
+                <mxCell id="206" value="" style="shape=cube;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;darkOpacity=0.05;darkOpacity2=0.1;align=left;" vertex="1" parent="204">
+                    <mxGeometry x="30" y="55" width="360" height="285" as="geometry"/>
+                </mxCell>
+                <mxCell id="207" value="&amp;lt;&amp;lt;executionEnvironment&amp;gt;&amp;gt;&lt;div&gt;iOS&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="204">
+                    <mxGeometry x="140" y="75" width="170" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="208" value="" style="group" vertex="1" connectable="0" parent="204">
+                    <mxGeometry x="165" y="17" width="90" height="43" as="geometry"/>
+                </mxCell>
+                <mxCell id="209" value="&amp;lt;&amp;lt;device&amp;gt;&amp;gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="208">
+                    <mxGeometry width="90" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="210" value="Apple iPhone" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="208">
+                    <mxGeometry y="13" width="90" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="211" value="" style="group" vertex="1" connectable="0" parent="204">
+                    <mxGeometry x="60" y="120" width="380" height="210" as="geometry"/>
+                </mxCell>
+                <mxCell id="212" value="" style="verticalLabelPosition=bottom;verticalAlign=top;html=1;shape=mxgraph.basic.rect;fillColor2=none;strokeWidth=1;size=20;indent=5;" vertex="1" parent="211">
+                    <mxGeometry y="-10" width="310" height="220" as="geometry"/>
+                </mxCell>
+                <mxCell id="213" value="" style="whiteSpace=wrap;html=1;shape=mxgraph.basic.document" vertex="1" parent="211">
+                    <mxGeometry x="270" width="27.33" height="30.32" as="geometry"/>
+                </mxCell>
+                <mxCell id="214" value="&lt;div&gt;&amp;lt;&amp;lt;artifact&amp;gt;&amp;gt;&lt;/div&gt;TerminatorApp.ipa" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="211">
+                    <mxGeometry x="100.00333333333333" y="-4.837096774193549" width="120" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="215" value="" style="group" vertex="1" connectable="0" parent="211">
+                    <mxGeometry x="9" y="40" width="131" height="62" as="geometry"/>
+                </mxCell>
+                <mxCell id="216" value="" style="verticalLabelPosition=bottom;verticalAlign=top;html=1;shape=mxgraph.basic.rect;fillColor2=none;strokeWidth=1;size=20;indent=5;" vertex="1" parent="215">
+                    <mxGeometry width="131" height="62" as="geometry"/>
+                </mxCell>
+                <mxCell id="217" value="&lt;div&gt;&amp;lt;&amp;lt;component&amp;gt;&amp;gt;&lt;/div&gt;Auth Client" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="215">
+                    <mxGeometry x="5.458333333333333" y="6" width="110" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="218" value="" style="group" vertex="1" connectable="0" parent="211">
+                    <mxGeometry x="150" y="40" width="120" height="62" as="geometry"/>
+                </mxCell>
+                <mxCell id="219" value="" style="verticalLabelPosition=bottom;verticalAlign=top;html=1;shape=mxgraph.basic.rect;fillColor2=none;strokeWidth=1;size=20;indent=5;" vertex="1" parent="218">
+                    <mxGeometry width="120" height="62" as="geometry"/>
+                </mxCell>
+                <mxCell id="220" value="&lt;div&gt;&amp;lt;&amp;lt;component&amp;gt;&amp;gt;&lt;/div&gt;Secure Storage" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="218">
+                    <mxGeometry x="5.000000000000001" y="6" width="110" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="221" value="" style="group" vertex="1" connectable="0" parent="211">
+                    <mxGeometry x="9" y="120" width="120" height="62" as="geometry"/>
+                </mxCell>
+                <mxCell id="222" value="" style="verticalLabelPosition=bottom;verticalAlign=top;html=1;shape=mxgraph.basic.rect;fillColor2=none;strokeWidth=1;size=20;indent=5;" vertex="1" parent="221">
+                    <mxGeometry width="120" height="62" as="geometry"/>
+                </mxCell>
+                <mxCell id="223" value="&lt;div&gt;&amp;lt;&amp;lt;component&amp;gt;&amp;gt;&lt;/div&gt;iOS Native Access" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="221">
+                    <mxGeometry x="1.6666666666666665" y="6" width="120" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="224" value="" style="endArrow=none;html=1;exitX=0;exitY=0;exitDx=210;exitDy=350;exitPerimeter=0;entryX=0.484;entryY=-0.005;entryDx=0;entryDy=0;entryPerimeter=0;" edge="1" parent="1" source="205" target="178">
+                    <mxGeometry width="50" height="50" relative="1" as="geometry">
+                        <mxPoint x="2280" y="970.3599999999999" as="sourcePoint"/>
+                        <mxPoint x="2090" y="1158" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="225" value="HTTPS" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" vertex="1" connectable="0" parent="224">
+                    <mxGeometry x="-0.0556" relative="1" as="geometry">
+                        <mxPoint as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="226" value="" style="group" vertex="1" connectable="0" parent="1">
+                    <mxGeometry x="2240" y="1187.5" width="190" height="172.5" as="geometry"/>
+                </mxCell>
+                <mxCell id="176" value="&amp;lt;&amp;lt;device&amp;gt;&amp;gt;&lt;div&gt;Terminator Backend&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="226">
+                    <mxGeometry x="2.5" width="130" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="177" value="" style="group" vertex="1" connectable="0" parent="226">
+                    <mxGeometry y="50" width="190" height="122.5" as="geometry"/>
+                </mxCell>
+                <mxCell id="178" value="" style="shape=cube;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;darkOpacity=0.05;darkOpacity2=0.1;align=left;" vertex="1" parent="177">
+                    <mxGeometry x="-100" y="-80" width="290" height="202.5" as="geometry"/>
+                </mxCell>
+                <mxCell id="179" value="" style="verticalLabelPosition=bottom;verticalAlign=top;html=1;shape=mxgraph.basic.rect;fillColor2=none;strokeWidth=1;size=20;indent=5;" vertex="1" parent="177">
+                    <mxGeometry width="120" height="62" as="geometry"/>
+                </mxCell>
+                <mxCell id="180" value="&lt;div&gt;&amp;lt;&amp;lt;component&amp;gt;&amp;gt;&lt;/div&gt;Terminator REST API" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="177">
+                    <mxGeometry x="-10" y="6" width="140" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="181" value="&amp;lt;&amp;lt;device&amp;gt;&amp;gt;&lt;div&gt;Terminator Backend&lt;/div&gt;" style="text;html=1;align=center;verticalAlign=middle;resizable=0;points=[];autosize=1;strokeColor=none;fillColor=none;" vertex="1" parent="177">
+                    <mxGeometry x="-10" y="-50" width="130" height="40" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>

@@ -1,0 +1,69 @@
+<mxfile host="app.diagrams.net" modified="2025-08-29T14:47:26.876Z" agent="GPT-5 Thinking" version="24.7.12" type="device">
+  <diagram id="terminator-fe-deployment" name="Frontend-Verteilungssicht">
+    <mxGraphModel dx="1280" dy="720" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="1169" pageHeight="827" math="0" shadow="0">
+      <root>
+        <mxCell id="0"/>
+        <mxCell id="1" parent="0"/>
+        
+        <!-- Device Container -->
+        <mxCell id="device" value="&laquo;device&raquo; User Smartphone" style="rounded=1;whiteSpace=wrap;container=1;collapsible=0;strokeColor=#000000;fillColor=#dae8fc;gradientColor=#ffffff;spacing=8;html=1;" vertex="1" parent="1">
+          <mxGeometry x="20" y="20" width="440" height="560" as="geometry"/>
+        </mxCell>
+        
+        <!-- Execution Environment -->
+        <mxCell id="env" value="&laquo;executionEnvironment&raquo; iOS / Android" style="rounded=1;whiteSpace=wrap;container=1;collapsible=0;strokeColor=#6c8ebf;fillColor=#ffffff;spacing=8;html=1;" vertex="1" parent="device">
+          <mxGeometry x="20" y="40" width="400" height="500" as="geometry"/>
+        </mxCell>
+        
+        <!-- Terminator App Artifact with internal components as bullet list -->
+        <mxCell id="app" value="&laquo;artifact&raquo; Terminator App&#xa;&#8226; UI / Chat&#xa;&#8226; Auth Client (Google / Apple)&#xa;&#8226; Push Client&#xa;&#8226; Secure Storage&#xa;&#8226; Calendar / Contacts Access" style="shape=rectangle;rounded=1;whiteSpace=wrap;strokeColor=#000000;fillColor=#ffffff;spacing=8;html=1;" vertex="1" parent="env">
+          <mxGeometry x="40" y="40" width="320" height="170" as="geometry"/>
+        </mxCell>
+        
+        <!-- Local integrations on device -->
+        <mxCell id="calendar" value="&laquo;system&raquo; Device Calendar" style="shape=rectangle;rounded=1;whiteSpace=wrap;strokeColor=#97d077;fillColor=#e1f5d0;spacing=8;html=1;" vertex="1" parent="env">
+          <mxGeometry x="40" y="240" width="150" height="70" as="geometry"/>
+        </mxCell>
+        
+        <mxCell id="share" value="&laquo;app/service&raquo; WhatsApp / SMS" style="shape=rectangle;rounded=1;whiteSpace=wrap;strokeColor=#ffbc00;fillColor=#fff2cc;spacing=8;html=1;" vertex="1" parent="env">
+          <mxGeometry x="210" y="240" width="150" height="70" as="geometry"/>
+        </mxCell>
+        
+        <!-- External services -->
+        <mxCell id="api" value="&laquo;node&raquo; Terminator API Gateway / Backend" style="shape=rectangle;rounded=1;whiteSpace=wrap;strokeColor=#000000;fillColor=#f8cecc;spacing=8;html=1;" vertex="1" parent="1">
+          <mxGeometry x="520" y="80" width="320" height="70" as="geometry"/>
+        </mxCell>
+        
+        <mxCell id="idp" value="&laquo;service&raquo; Identity Provider (Google / Apple)" style="shape=rectangle;rounded=1;whiteSpace=wrap;strokeColor=#000000;fillColor=#ffe6cc;spacing=8;html=1;" vertex="1" parent="1">
+          <mxGeometry x="520" y="200" width="320" height="70" as="geometry"/>
+        </mxCell>
+        
+        <mxCell id="push" value="&laquo;service&raquo; Push (APNs / FCM)" style="shape=rectangle;rounded=1;whiteSpace=wrap;strokeColor=#000000;fillColor=#d5e8d4;spacing=8;html=1;" vertex="1" parent="1">
+          <mxGeometry x="520" y="320" width="320" height="70" as="geometry"/>
+        </mxCell>
+        
+        <!-- Edges -->
+        <mxCell id="e_app_api" value="HTTPS / REST (JSON)" style="edgeStyle=elbowEdgeStyle;rounded=1;endArrow=block;html=1;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="app" target="api">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        
+        <mxCell id="e_app_idp" value="OAuth2 / OIDC" style="edgeStyle=elbowEdgeStyle;rounded=1;endArrow=block;html=1;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="app" target="idp">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        
+        <mxCell id="e_push_app" value="APNs / FCM Push" style="edgeStyle=elbowEdgeStyle;rounded=1;endArrow=block;html=1;labelBackgroundColor=#FFFFFF;" edge="1" parent="1" source="push" target="device">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        
+        <mxCell id="e_app_calendar" value="OS Framework (EventKit / Calendar Provider)" style="edgeStyle=elbowEdgeStyle;rounded=1;dashed=1;endArrow=block;html=1;labelBackgroundColor=#FFFFFF;" edge="1" parent="env" source="app" target="calendar">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        
+        <mxCell id="e_app_share" value="Share Sheet / Deep Link" style="edgeStyle=elbowEdgeStyle;rounded=1;dashed=1;endArrow=block;html=1;labelBackgroundColor=#FFFFFF;" edge="1" parent="env" source="app" target="share">
+          <mxGeometry relative="1" as="geometry"/>
+        </mxCell>
+        
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>

@@ -1,0 +1,321 @@
+<mxfile host="65bd71144e">
+    <diagram id="2h7kzMS3M9pETmH9WqQr" name="Seite-1">
+        <mxGraphModel dx="2274" dy="1494" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+            <root>
+                <mxCell id="0"/>
+                <mxCell id="1" parent="0"/>
+                <mxCell id="92" value="" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+                    <mxGeometry x="890" y="80" width="1070" height="1030" as="geometry"/>
+                </mxCell>
+                <mxCell id="91" value="" style="rounded=0;whiteSpace=wrap;html=1;" parent="1" vertex="1">
+                    <mxGeometry x="170" y="115" width="660" height="795" as="geometry"/>
+                </mxCell>
+                <mxCell id="18" value="&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;Backend (UserManagementService)&lt;/span&gt;" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};size=50;" parent="1" vertex="1">
+                    <mxGeometry x="240" y="180" width="190" height="650" as="geometry"/>
+                </mxCell>
+                <mxCell id="31" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" parent="18" vertex="1">
+                    <mxGeometry x="90" y="80" width="10" height="60" as="geometry"/>
+                </mxCell>
+                <mxCell id="32" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" parent="18" vertex="1">
+                    <mxGeometry x="90" y="200" width="10" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="33" value="Store Regiser&lt;div&gt;Date in DB&lt;/div&gt;" style="html=1;align=left;spacingLeft=2;endArrow=block;rounded=0;edgeStyle=orthogonalEdgeStyle;curved=0;rounded=0;" parent="18" source="31" target="32" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="-55" y="180" as="sourcePoint"/>
+                        <Array as="points">
+                            <mxPoint y="130"/>
+                            <mxPoint y="210"/>
+                        </Array>
+                        <mxPoint as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="38" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" parent="18" vertex="1">
+                    <mxGeometry x="90" y="270" width="10" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="42" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" parent="18" vertex="1">
+                    <mxGeometry x="90" y="370" width="10" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="50" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" parent="18" vertex="1">
+                    <mxGeometry x="90" y="480" width="10" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="52" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" parent="18" vertex="1">
+                    <mxGeometry x="90" y="570" width="10" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="19" value="&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;Frontend&lt;/span&gt;&lt;div&gt;(Mobile App)&lt;/div&gt;" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};size=50;" parent="1" vertex="1">
+                    <mxGeometry x="570" y="180" width="150" height="650" as="geometry"/>
+                </mxCell>
+                <mxCell id="34" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" parent="19" vertex="1">
+                    <mxGeometry x="70" y="220" width="10" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="43" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" parent="19" vertex="1">
+                    <mxGeometry x="70" y="390" width="10" height="30" as="geometry"/>
+                </mxCell>
+                <mxCell id="47" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" parent="19" vertex="1">
+                    <mxGeometry x="70" y="460" width="10" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="48" value="Store Token&amp;nbsp;" style="html=1;align=left;spacingLeft=2;endArrow=block;rounded=0;edgeStyle=orthogonalEdgeStyle;curved=0;rounded=0;" parent="19" target="47" edge="1">
+                    <mxGeometry x="-0.8519" y="-20" relative="1" as="geometry">
+                        <mxPoint x="80" y="410" as="sourcePoint"/>
+                        <Array as="points">
+                            <mxPoint x="180" y="410"/>
+                            <mxPoint x="180" y="480"/>
+                        </Array>
+                        <mxPoint as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="53" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" parent="19" vertex="1">
+                    <mxGeometry x="70" y="600" width="10" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="20" value="&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;Backend (UserManagementService)&lt;/span&gt;" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};size=50;" parent="1" vertex="1">
+                    <mxGeometry x="1160" y="180" width="190" height="860" as="geometry"/>
+                </mxCell>
+                <mxCell id="69" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" parent="20" vertex="1">
+                    <mxGeometry x="90" y="240" width="10" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="76" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" parent="20" vertex="1">
+                    <mxGeometry x="90" y="360" width="10" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="77" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" parent="20" vertex="1">
+                    <mxGeometry x="90" y="460" width="10" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="79" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" parent="20" vertex="1">
+                    <mxGeometry x="90" y="560" width="10" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="88" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" parent="20" vertex="1">
+                    <mxGeometry x="90" y="680" width="10" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="89" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" parent="20" vertex="1">
+                    <mxGeometry x="90" y="770" width="10" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="21" value="&lt;span style=&quot;color: rgb(0, 0, 0);&quot;&gt;Frontend&lt;/span&gt;&lt;div&gt;(Mobile App)&lt;/div&gt;" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};size=50;" parent="1" vertex="1">
+                    <mxGeometry x="1490" y="180" width="150" height="860" as="geometry"/>
+                </mxCell>
+                <mxCell id="66" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" parent="21" vertex="1">
+                    <mxGeometry x="70" y="205" width="10" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="81" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" parent="21" vertex="1">
+                    <mxGeometry x="70" y="575" width="10" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="84" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" parent="21" vertex="1">
+                    <mxGeometry x="70" y="670" width="10" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="90" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" parent="21" vertex="1">
+                    <mxGeometry x="70" y="800" width="10" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="23" value="" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};participant=umlActor;size=50;" parent="1" vertex="1">
+                    <mxGeometry x="1800" y="180" width="30" height="240" as="geometry"/>
+                </mxCell>
+                <mxCell id="56" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" parent="23" vertex="1">
+                    <mxGeometry x="10" y="90" width="10" height="50" as="geometry"/>
+                </mxCell>
+                <mxCell id="57" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" parent="23" vertex="1">
+                    <mxGeometry x="10" y="180" width="10" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="58" value="check login Date&amp;nbsp;&lt;div&gt;and generate&amp;nbsp;&lt;/div&gt;&lt;div&gt;Google&amp;nbsp;&lt;span style=&quot;background-color: light-dark(#ffffff, var(--ge-dark-color, #121212));&quot;&gt;Token&lt;/span&gt;&lt;/div&gt;" style="html=1;align=left;spacingLeft=2;endArrow=block;rounded=0;edgeStyle=orthogonalEdgeStyle;curved=0;rounded=0;" parent="23" source="56" target="57" edge="1">
+                    <mxGeometry x="-0.9273" y="-35" relative="1" as="geometry">
+                        <mxPoint x="15" y="160" as="sourcePoint"/>
+                        <Array as="points">
+                            <mxPoint x="130" y="115"/>
+                            <mxPoint x="130" y="190"/>
+                        </Array>
+                        <mxPoint as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="26" value="&lt;div style=&quot;font-weight: 400; text-wrap-mode: wrap;&quot;&gt;Google&amp;nbsp;&lt;/div&gt;&lt;div style=&quot;font-weight: 400; text-wrap-mode: wrap;&quot;&gt;(OAuth2 System)&lt;/div&gt;" style="text;align=center;fontStyle=1;verticalAlign=middle;spacingLeft=3;spacingRight=3;strokeColor=none;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;" parent="1" vertex="1">
+                    <mxGeometry x="1830" y="190" width="80" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="28" value="Send Regiser Date" style="html=1;verticalAlign=bottom;startArrow=oval;startFill=1;endArrow=block;startSize=8;curved=0;rounded=0;" parent="1" source="19" edge="1">
+                    <mxGeometry width="60" relative="1" as="geometry">
+                        <mxPoint x="464.9999999999998" y="270.0000000000001" as="sourcePoint"/>
+                        <mxPoint x="340.5" y="270" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="37" value="Send 200&amp;nbsp;" style="html=1;verticalAlign=bottom;endArrow=block;curved=0;rounded=0;dashed=1;dashPattern=8 8;" parent="1" edge="1">
+                    <mxGeometry width="80" relative="1" as="geometry">
+                        <mxPoint x="340" y="410" as="sourcePoint"/>
+                        <mxPoint x="640" y="410" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="39" value="Send Login Date" style="html=1;verticalAlign=bottom;endArrow=block;curved=0;rounded=0;" parent="1" source="34" target="38" edge="1">
+                    <mxGeometry width="80" relative="1" as="geometry">
+                        <mxPoint x="350" y="490" as="sourcePoint"/>
+                        <mxPoint x="655" y="490" as="targetPoint"/>
+                        <mxPoint as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="41" value="Check Date and&amp;nbsp;&lt;div&gt;and generate&amp;nbsp;&lt;/div&gt;&lt;div&gt;JWT Token&lt;/div&gt;" style="html=1;align=left;spacingLeft=2;endArrow=block;rounded=0;edgeStyle=orthogonalEdgeStyle;curved=0;rounded=0;" parent="1" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="330" y="480" as="sourcePoint"/>
+                        <Array as="points">
+                            <mxPoint x="240" y="480"/>
+                            <mxPoint x="240" y="560"/>
+                        </Array>
+                        <mxPoint x="330" y="560" as="targetPoint"/>
+                        <mxPoint as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="44" value="send Token&amp;nbsp;" style="html=1;verticalAlign=bottom;endArrow=block;curved=0;rounded=0;dashed=1;dashPattern=8 8;" parent="1" target="43" edge="1">
+                    <mxGeometry width="80" relative="1" as="geometry">
+                        <mxPoint x="340" y="570" as="sourcePoint"/>
+                        <mxPoint x="360" y="540" as="targetPoint"/>
+                        <mxPoint as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="46" value="send Request with Token in header" style="html=1;verticalAlign=bottom;endArrow=block;curved=0;rounded=0;" parent="1" edge="1">
+                    <mxGeometry width="80" relative="1" as="geometry">
+                        <mxPoint x="640" y="670" as="sourcePoint"/>
+                        <mxPoint x="340" y="670" as="targetPoint"/>
+                        <mxPoint as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="51" value="Extract Token and&lt;div&gt;check if user is&amp;nbsp;&lt;/div&gt;&lt;div&gt;Auther&lt;/div&gt;" style="html=1;align=left;spacingLeft=2;endArrow=block;rounded=0;edgeStyle=orthogonalEdgeStyle;curved=0;rounded=0;" parent="1" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="330" y="680" as="sourcePoint"/>
+                        <Array as="points">
+                            <mxPoint x="240" y="680"/>
+                            <mxPoint x="240" y="760"/>
+                        </Array>
+                        <mxPoint x="330" y="760" as="targetPoint"/>
+                        <mxPoint as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="54" value="send Respons ba" style="html=1;verticalAlign=bottom;endArrow=block;curved=0;rounded=0;dashed=1;dashPattern=8 8;" parent="1" edge="1">
+                    <mxGeometry width="80" relative="1" as="geometry">
+                        <mxPoint x="340" y="790" as="sourcePoint"/>
+                        <mxPoint x="640" y="790" as="targetPoint"/>
+                        <mxPoint as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="59" value="" style="shape=umlLifeline;perimeter=lifelinePerimeter;whiteSpace=wrap;html=1;container=1;dropTarget=0;collapsible=0;recursiveResize=0;outlineConnect=0;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};participant=umlActor;size=50;" parent="1" vertex="1">
+                    <mxGeometry x="990" y="180" width="30" height="390" as="geometry"/>
+                </mxCell>
+                <mxCell id="71" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" parent="59" vertex="1">
+                    <mxGeometry x="10" y="270" width="10" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="74" value="" style="html=1;points=[[0,0,0,0,5],[0,1,0,0,-5],[1,0,0,0,5],[1,1,0,0,-5]];perimeter=orthogonalPerimeter;outlineConnect=0;targetShapes=umlLifeline;portConstraint=eastwest;newEdgeStyle={&quot;curved&quot;:0,&quot;rounded&quot;:0};" parent="59" vertex="1">
+                    <mxGeometry x="10" y="340" width="10" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="63" value="&lt;div style=&quot;font-weight: 400; text-wrap-mode: wrap;&quot;&gt;Google&amp;nbsp;&lt;/div&gt;&lt;div style=&quot;font-weight: 400; text-wrap-mode: wrap;&quot;&gt;(Verefication System)&lt;/div&gt;" style="text;align=center;fontStyle=1;verticalAlign=middle;spacingLeft=3;spacingRight=3;strokeColor=none;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;html=1;" parent="1" vertex="1">
+                    <mxGeometry x="1020" y="190" width="80" height="40" as="geometry"/>
+                </mxCell>
+                <mxCell id="65" value="Send reques throw Google Login UI&amp;nbsp;" style="html=1;verticalAlign=bottom;startArrow=oval;startFill=1;endArrow=block;startSize=8;curved=0;rounded=0;entryX=0;entryY=0;entryDx=0;entryDy=5;entryPerimeter=0;" parent="1" source="21" target="56" edge="1">
+                    <mxGeometry width="60" relative="1" as="geometry">
+                        <mxPoint x="1760" y="280.0000000000001" as="sourcePoint"/>
+                        <mxPoint x="1635.5" y="280" as="targetPoint"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="67" value="send Token Back&amp;nbsp;" style="html=1;verticalAlign=bottom;endArrow=block;curved=0;rounded=0;exitX=0;exitY=1;exitDx=0;exitDy=-5;exitPerimeter=0;dashed=1;dashPattern=8 8;" parent="1" source="57" edge="1">
+                    <mxGeometry width="80" relative="1" as="geometry">
+                        <mxPoint x="1660" y="390.29" as="sourcePoint"/>
+                        <mxPoint x="1570" y="395" as="targetPoint"/>
+                        <mxPoint as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="70" value="send Google Token" style="html=1;verticalAlign=bottom;endArrow=block;curved=0;rounded=0;entryX=1;entryY=0;entryDx=0;entryDy=5;entryPerimeter=0;" parent="1" source="21" target="69" edge="1">
+                    <mxGeometry x="-0.0016" width="80" relative="1" as="geometry">
+                        <mxPoint x="1370" y="420" as="sourcePoint"/>
+                        <mxPoint x="1450" y="420" as="targetPoint"/>
+                        <mxPoint as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="72" value="send Google Token" style="html=1;verticalAlign=bottom;endArrow=block;curved=0;rounded=0;" parent="1" edge="1">
+                    <mxGeometry x="-0.0016" width="80" relative="1" as="geometry">
+                        <mxPoint x="1250" y="460" as="sourcePoint"/>
+                        <mxPoint x="1010" y="460" as="targetPoint"/>
+                        <mxPoint as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="73" value="Verify Token&amp;nbsp;" style="html=1;align=left;spacingLeft=2;endArrow=block;rounded=0;edgeStyle=orthogonalEdgeStyle;curved=0;rounded=0;" parent="1" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="1000" y="480" as="sourcePoint"/>
+                        <Array as="points">
+                            <mxPoint x="910" y="480"/>
+                            <mxPoint x="910" y="530"/>
+                            <mxPoint x="1000" y="530"/>
+                        </Array>
+                        <mxPoint x="1000" y="530" as="targetPoint"/>
+                        <mxPoint as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="75" value="send verefication Date" style="html=1;verticalAlign=bottom;endArrow=block;curved=0;rounded=0;dashed=1;dashPattern=8 8;" parent="1" edge="1">
+                    <mxGeometry width="80" relative="1" as="geometry">
+                        <mxPoint x="1010" y="550" as="sourcePoint"/>
+                        <mxPoint x="1250" y="550" as="targetPoint"/>
+                        <mxPoint as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="78" value="store user Date in&amp;nbsp;&lt;div&gt;DB&amp;nbsp;&lt;/div&gt;" style="html=1;align=left;spacingLeft=2;endArrow=block;rounded=0;edgeStyle=orthogonalEdgeStyle;curved=0;rounded=0;" parent="1" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="1250" y="570" as="sourcePoint"/>
+                        <Array as="points">
+                            <mxPoint x="1160" y="570"/>
+                            <mxPoint x="1160" y="650"/>
+                        </Array>
+                        <mxPoint x="1250" y="650" as="targetPoint"/>
+                        <mxPoint as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="80" value="Generate JWT&lt;div&gt;Token&lt;/div&gt;" style="html=1;align=left;spacingLeft=2;endArrow=block;rounded=0;edgeStyle=orthogonalEdgeStyle;curved=0;rounded=0;" parent="1" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="1250.02" y="680" as="sourcePoint"/>
+                        <Array as="points">
+                            <mxPoint x="1160.02" y="680"/>
+                            <mxPoint x="1160.02" y="760"/>
+                        </Array>
+                        <mxPoint x="1250.02" y="760" as="targetPoint"/>
+                        <mxPoint as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="82" value="send Token&amp;nbsp;" style="html=1;verticalAlign=bottom;endArrow=block;curved=0;rounded=0;dashed=1;dashPattern=8 8;" parent="1" edge="1">
+                    <mxGeometry width="80" relative="1" as="geometry">
+                        <mxPoint x="1265" y="780" as="sourcePoint"/>
+                        <mxPoint x="1560" y="780" as="targetPoint"/>
+                        <mxPoint as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="83" value="Store Token&amp;nbsp;" style="html=1;align=left;spacingLeft=2;endArrow=block;rounded=0;edgeStyle=orthogonalEdgeStyle;curved=0;rounded=0;" parent="1" edge="1">
+                    <mxGeometry x="-0.8519" y="-20" relative="1" as="geometry">
+                        <mxPoint x="1570" y="790" as="sourcePoint"/>
+                        <Array as="points">
+                            <mxPoint x="1670" y="790"/>
+                            <mxPoint x="1670" y="860"/>
+                        </Array>
+                        <mxPoint x="1570" y="860" as="targetPoint"/>
+                        <mxPoint as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="85" value="send Request with Token in header" style="html=1;verticalAlign=bottom;endArrow=block;curved=0;rounded=0;" parent="1" edge="1">
+                    <mxGeometry width="80" relative="1" as="geometry">
+                        <mxPoint x="1560" y="870" as="sourcePoint"/>
+                        <mxPoint x="1260" y="870" as="targetPoint"/>
+                        <mxPoint as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="86" value="Extract Token and&lt;div&gt;check if user is&amp;nbsp;&lt;/div&gt;&lt;div&gt;Auther&lt;/div&gt;" style="html=1;align=left;spacingLeft=2;endArrow=block;rounded=0;edgeStyle=orthogonalEdgeStyle;curved=0;rounded=0;" parent="1" edge="1">
+                    <mxGeometry relative="1" as="geometry">
+                        <mxPoint x="1250" y="880" as="sourcePoint"/>
+                        <Array as="points">
+                            <mxPoint x="1160" y="880"/>
+                            <mxPoint x="1160" y="960"/>
+                        </Array>
+                        <mxPoint x="1250" y="960" as="targetPoint"/>
+                        <mxPoint as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="87" value="send Respons back" style="html=1;verticalAlign=bottom;endArrow=block;curved=0;rounded=0;dashed=1;dashPattern=8 8;" parent="1" edge="1">
+                    <mxGeometry width="80" relative="1" as="geometry">
+                        <mxPoint x="1260" y="990" as="sourcePoint"/>
+                        <mxPoint x="1560" y="990" as="targetPoint"/>
+                        <mxPoint as="offset"/>
+                    </mxGeometry>
+                </mxCell>
+                <mxCell id="93" value="&lt;p data-start=&quot;158&quot; data-end=&quot;601&quot;&gt;Der Zahlungsprozess wurde in unserem System mittels &lt;strong data-start=&quot;210&quot; data-end=&quot;232&quot;&gt;Aktivitätsdiagramm&lt;/strong&gt; modelliert. Diese Wahl liegt darin begründet, dass Aktivitätsdiagramme besonders geeignet sind, &lt;strong data-start=&quot;329&quot; data-end=&quot;392&quot;&gt;komplexe Kontrollflüsse, alternative Pfade und Datenobjekte&lt;/strong&gt; darzustellen – Aspekte, die für einen Bezahlprozess mit Paywall, Payment-Erfolg/-Fehlschlag und parallelen Abläufen (z. B. Bestätigung im Frontend und Status-Update im Backend) von zentraler Bedeutung sind.&lt;/p&gt;&#xa;&lt;p data-start=&quot;603&quot; data-end=&quot;960&quot;&gt;Zwar würde sich dieser Prozess ebenso gut für ein &lt;strong data-start=&quot;653&quot; data-end=&quot;672&quot;&gt;Sequenzdiagramm&lt;/strong&gt; eignen, da dort die &lt;strong data-start=&quot;693&quot; data-end=&quot;770&quot;&gt;zeitliche Interaktion zwischen Mobile App, Backend, Stripe und dem Nutzer&lt;/strong&gt; sehr präzise abgebildet werden könnte. Ein Sequenzdiagramm würde das Aktivitätsdiagramm also &lt;strong data-start=&quot;864&quot; data-end=&quot;889&quot;&gt;hervorragend ergänzen&lt;/strong&gt;, indem es die &lt;strong data-start=&quot;904&quot; data-end=&quot;944&quot;&gt;Nachrichtenflüsse und Aufrufabfolgen&lt;/strong&gt; verdeutlicht.&lt;/p&gt;&#xa;&lt;p data-start=&quot;962&quot; data-end=&quot;1578&quot;&gt;Wir haben uns jedoch bewusst dagegen entschieden, &lt;strong data-start=&quot;1012&quot; data-end=&quot;1056&quot;&gt;denselben Prozess doppelt zu modellieren&lt;/strong&gt;, da dies den Mehrwert in unserer Abgabe reduziert hätte. Stattdessen wollen wir das Sequenzdiagramm nutzen, um &lt;strong data-start=&quot;1168&quot; data-end=&quot;1214&quot;&gt;einen anderen, ebenfalls wichtigen Prozess&lt;/strong&gt; (z. B. die Terminkollisionserkennung und -auflösung oder den Negotiation-Flow) darzustellen. Damit zeigen wir, dass wir nicht nur in der Lage sind, &lt;strong data-start=&quot;1363&quot; data-end=&quot;1423&quot;&gt;einen komplexen Ablauf in verschiedenen UML-Perspektiven&lt;/strong&gt; konsistent zu modellieren, sondern auch, dass wir ein &lt;strong data-start=&quot;1478&quot; data-end=&quot;1548&quot;&gt;breites Verständnis für die unterschiedlichen Einsatzmöglichkeiten&lt;/strong&gt; der Diagrammarten besitzen.&lt;/p&gt;&#xa;&lt;p data-start=&quot;1580&quot; data-end=&quot;1828&quot;&gt;Auf diese Weise verdeutlichen wir die &lt;strong data-start=&quot;1618&quot; data-end=&quot;1650&quot;&gt;Beherrschung von Komplexität&lt;/strong&gt; beim Paymentprozess und gleichzeitig eine &lt;strong data-start=&quot;1693&quot; data-end=&quot;1734&quot;&gt;Weitsicht in der Modellierungsauswahl&lt;/strong&gt;, indem wir mit dem Sequenzdiagramm bewusst eine &lt;strong data-start=&quot;1783&quot; data-end=&quot;1813&quot;&gt;andere Facette des Systems&lt;/strong&gt; hervorheben.&lt;/p&gt;" style="text;whiteSpace=wrap;html=1;" vertex="1" parent="1">
+                    <mxGeometry x="2410" y="470" width="560" height="440" as="geometry"/>
+                </mxCell>
+                <mxCell id="94" style="edgeStyle=none;html=1;" edge="1" parent="1" source="93" target="93">
+                    <mxGeometry relative="1" as="geometry"/>
+                </mxCell>
+            </root>
+        </mxGraphModel>
+    </diagram>
+</mxfile>
